@@ -1,2 +1,2 @@
 Images
-(lab.jpb)[lab.jpg]
+[lab.jpb](lab.jpg)
